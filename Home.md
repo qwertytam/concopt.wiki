@@ -1,0 +1,21 @@
+References:
+- https://www.airliners.net/forum/viewtopic.php?t=97611
+- https://www.heritageconcorde.com/seasonal-schedules--charter-flights
+- https://github.com/AwkBot/ActiveSkyXP-Helper/blob/master/src/Scripts/metar_asxp.lua
+- https://apps.dtic.mil/sti/pdfs/ADA280006.pdf
+- https://www.mae.ncsu.edu/aerolabs/wp-content/uploads/sites/21/2019/09/MAE352_Lab-1_Handout.pdf
+- https://commons.erau.edu/cgi/viewcontent.cgi?article=1642&context=ijaaa
+- https://ntrs.nasa.gov/api/citations/19740005969/downloads/19740005969.pdf
+- https://apps.dtic.mil/sti/pdfs/ADA569074.pdf
+- https://www.engineeringtoolbox.com/elevation-speed-sound-air-d_1534.html
+- https://aerotoolbox.com/crosswind/
+- https://aviation.stackexchange.com/questions/43610/how-to-calculate-the-real-ground-speed-from-true-air-speed
+- https://aviation.stackexchange.com/questions/98750/how-to-calculate-required-true-airspeed-to-maintain-desired-ground-speed?rq=1
+- https://aviation.stackexchange.com/questions/80567/what-is-the-definition-of-geometric-height-referred-in-the-isa-model
+- https://aviation.stackexchange.com/questions/84975/how-much-aerodynamic-heating-do-jetliners-endure
+- https://aviation.stackexchange.com/questions/83545/when-and-where-are-anti-ice-required-for-supersonic-flight/83551#83551
+- https://en.wikipedia.org/wiki/Total_air_temperature
+- https://archive.org/details/introductiontofl0000ande_6edi/page/184/mode/2up
+- https://en.wikipedia.org/wiki/Impact_pressure
+- https://en.wikipedia.org/wiki/Dynamic_pressure
+- https://en.wikipedia.org/wiki/Stagnation_pressure
